@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Blue Bird Finance - Expert financial services in Sambhajinagar. Insurance, Loans, and Mutual Funds. Serving since 2010.">
+    <meta name="description" content="Blue Bird Finance - Expert financial services in Sambhajinagar. Insurance, Loans, and Mutual Funds. Serving since 2024.">
     <meta name="keywords" content="finance, insurance, loans, mutual funds, Sambhajinagar, Aurangabad, Blue Bird Finance">
     <meta name="author" content="Blue Bird Finance">
     <meta name="theme-color" content="#3b82f6">
@@ -18,10 +18,10 @@
     
     <title>Blue Bird Finance | Insurance • Loans • Mutual Funds</title>
     
-    <!-- Favicon (optional) -->
+    <!-- Favicon -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐦</text></svg>">
     
-    <!-- Tailwind CSS CDN (okay for this site) -->
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -121,7 +121,7 @@
                 <div data-aos="fade-up" data-aos-duration="1000">
                     <div class="inline-flex items-center space-x-2 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-full px-4 py-2 mb-6">
                         <i class="fas fa-shield-alt text-primary"></i>
-                        <span class="text-sm text-gray-600 dark:text-gray-300">Trusted Since 2010</span>
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Trusted Since 2024</span>
                     </div>
                     
                     <h1 class="hero-title text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6 text-gray-900 dark:text-white">
@@ -132,7 +132,7 @@
                     
                     <p class="text-lg text-gray-600 dark:text-gray-400 mb-8 max-w-lg">
                         Expert guidance in Insurance, Loans, and Mutual Funds. 
-                        Serving Sambhajinagar with integrity since 2010.
+                        Serving Sambhajinagar with integrity since 2024.
                     </p>
                     
                     <div class="flex flex-wrap gap-4 mb-12">
@@ -140,33 +140,34 @@
                             <span>Get Free Consultation</span>
                             <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
                         </a>
-                        <a href="#services" class="group inline-flex items-center space-x-2 bg-gradient-to-r from-primary to-secondary text-white px-8 py-4 rounded-full font-semibold hover:shadow-2xl hover:shadow-primary/25 transition-all transform hover:-translate-y-1">
+                        <a href="#services" class="inline-flex items-center space-x-2 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white px-8 py-4 rounded-full font-semibold hover:border-primary transition-all transform hover:-translate-y-1">
                             <span>Explore Services</span>
                             <i class="fas fa-compass"></i>
                         </a>
                     </div>
-                    
+
+                    <!-- Updated Stats Section -->
                     <div class="flex gap-8">
                         <div>
-                            <h3 class="text-4xl font-bold text-gradient counter" data-target="500">0</h3>
+                            <h3 class="text-4xl font-bold text-gradient counter" data-target="100">0</h3>
                             <p class="text-gray-500 dark:text-gray-400 text-sm">Happy Customers</p>
                         </div>
                         <div>
-                            <h3 class="text-4xl font-bold text-gradient counter" data-target="15">0</h3>
+                            <h3 class="text-4xl font-bold text-gradient counter" data-target="3">0</h3>
                             <p class="text-gray-500 dark:text-gray-400 text-sm">Years Experience</p>
                         </div>
                         <div>
-                            <h3 class="text-4xl font-bold text-gradient counter" data-target="100">0</h3>
-                            <p class="text-gray-500 dark:text-gray-400 text-sm">Satisfaction %</p>
+                            <h3 class="text-4xl font-bold text-gradient counter" data-target="90">0</h3>
+                            <p class="text-gray-500 dark:text-gray-400 text-sm">Satisfaction</p>
                         </div>
                     </div>
                 </div>
                 
-                <!-- Right Content -->
+                <!-- Right Content (Fixed Alignment) -->
                 <div class="relative" data-aos="fade-left" data-aos-duration="1200">
-                    <div class="flex flex-col lg:flex-row gap-4 items-start">
+                    <div class="flex flex-col lg:flex-row gap-4 lg:gap-6 items-start">
                         <!-- Live Market Ticker -->
-                        <div class="market-ticker w-full lg:w-auto">
+                        <div class="w-full lg:w-64 xl:w-72">
                             <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-4 shadow-2xl">
                                 <div class="flex items-center space-x-2 mb-3">
                                     <i class="fas fa-chart-line text-green-500"></i>
@@ -177,20 +178,20 @@
                                     </span>
                                 </div>
                                 <div class="space-y-2">
-                                    <div class="flex justify-between items-center space-x-6">
+                                    <div class="flex justify-between items-center">
                                         <span class="text-sm text-gray-500 dark:text-gray-400">SENSEX</span>
-                                        <span class="font-semibold" id="sensex">75,234.12</span>
-                                        <span class="text-green-500 text-sm" id="sensexChange">+0.45%</span>
+                                        <span class="font-semibold text-sm" id="sensex">75,234.12</span>
+                                        <span class="text-green-500 text-xs" id="sensexChange">+0.45%</span>
                                     </div>
-                                    <div class="flex justify-between items-center space-x-6">
+                                    <div class="flex justify-between items-center">
                                         <span class="text-sm text-gray-500 dark:text-gray-400">NIFTY 50</span>
-                                        <span class="font-semibold" id="nifty">22,845.67</span>
-                                        <span class="text-green-500 text-sm" id="niftyChange">+0.38%</span>
+                                        <span class="font-semibold text-sm" id="nifty">22,845.67</span>
+                                        <span class="text-green-500 text-xs" id="niftyChange">+0.38%</span>
                                     </div>
-                                    <div class="flex justify-between items-center space-x-6">
+                                    <div class="flex justify-between items-center">
                                         <span class="text-sm text-gray-500 dark:text-gray-400">USD/INR</span>
-                                        <span class="font-semibold" id="usdinr">83.45</span>
-                                        <span class="text-red-500 text-sm" id="usdinrChange">-0.12%</span>
+                                        <span class="font-semibold text-sm" id="usdinr">83.45</span>
+                                        <span class="text-red-500 text-xs" id="usdinrChange">-0.12%</span>
                                     </div>
                                 </div>
                                 <div class="text-right text-xs text-gray-500 mt-2">
@@ -200,18 +201,18 @@
                         </div>
                         
                         <!-- Floating Cards -->
-                        <div class="floating-cards-container flex flex-col gap-3">
+                        <div class="floating-cards-container flex flex-col gap-3 w-full lg:w-auto">
                             <div class="floating-card-side">
                                 <i class="fas fa-shield-virus text-xl text-primary"></i>
-                                <span class="text-sm text-gray-900 dark:text-white">Term Plan ₹1 Cr @ ₹490/mo</span>
+                                <span class="text-sm text-gray-900 dark:text-white">Insurnce</span>
                             </div>
                             <div class="floating-card-side">
                                 <i class="fas fa-home text-xl text-primary"></i>
-                                <span class="text-sm text-gray-900 dark:text-white">Home Loan @ 8.40%*</span>
+                                <span class="text-sm text-gray-900 dark:text-white">Home Loan</span>
                             </div>
                             <div class="floating-card-side">
                                 <i class="fas fa-chart-pie text-xl text-primary"></i>
-                                <span class="text-sm text-gray-900 dark:text-white">SIP from ₹500/mo</span>
+                                <span class="text-sm text-gray-900 dark:text-white">Mutual Fund</span>
                             </div>
                         </div>
                     </div>
@@ -252,19 +253,23 @@
                     <ul class="space-y-2 mb-6">
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>Term Plan:</strong> ₹1 Cr @ ₹490/mo*</span>
+                            <span><strong>Life Insurance</strong>
                         </li>
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>Health:</strong> ₹10L @ ₹12k/yr*</span>
+                            <span><strong>Health</strong>
                         </li>
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>Motor:</strong> Comprehensive & Third Party</span>
+                            <span><strong>Motor</strong>
+                        </li>
+                        <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
+                            <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
+                            <span><strong>Solar & Fire</strong>
                         </li>
                     </ul>
                     <div class="text-xs text-gray-500 dark:text-gray-500 mb-4">
-                        Partners: LIC, HDFC Life, ICICI Pru, Bajaj Allianz
+                        Partners: ICICI Pru, Kotak, Axis, New India Assurance, TATA AIG, Niva Bupa. 
                     </div>
                     <a href="#contact" class="service-link inline-flex items-center space-x-2 text-primary font-semibold">
                         <span>Get Insurance Quote</span>
@@ -282,19 +287,19 @@
                     <ul class="space-y-2 mb-6">
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>Home Loan:</strong> Starting @ 8.40% p.a.*</span>
+                            <span><strong>Home Loan</strong>
                         </li>
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>Business Loan:</strong> Up to ₹50L @ 12%*</span>
+                            <span><strong>Business Loan</strong>
                         </li>
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>Personal Loan:</strong> @ 10.50% onwards*</span>
+                            <span><strong>Personal Loan</strong>
                         </li>
                     </ul>
                     <div class="text-xs text-gray-500 dark:text-gray-500 mb-4">
-                        Partners: SBI, HDFC Bank, ICICI Bank, Axis Bank
+                        Partners: SBI, HDFC Bank, IDFC First, Kotak. 
                     </div>
                     <a href="#contact" class="service-link inline-flex items-center space-x-2 text-primary font-semibold">
                         <span>Check Eligibility</span>
@@ -312,19 +317,15 @@
                     <ul class="space-y-2 mb-6">
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>SIP:</strong> Start from ₹500/month</span>
+                            <span><strong>SIP</strong>
                         </li>
                         <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
                             <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>ELSS:</strong> Tax saving under 80C</span>
-                        </li>
-                        <li class="flex items-start space-x-2 text-sm text-gray-700 dark:text-gray-300">
-                            <i class="fas fa-check-circle text-green-500 text-sm mt-1"></i>
-                            <span><strong>NPS, SGB:</strong> Retirement & Gold Bonds</span>
+                            <span><strong>lumpsum</strong>
                         </li>
                     </ul>
                     <div class="text-xs text-gray-500 dark:text-gray-500 mb-4">
-                        Partners: SBI MF, HDFC MF, ICICI Pru MF, Axis MF
+                        Partners: ICICI Pru MF, Axis MF, Aditya Biral MF, TATA MF.
                     </div>
                     <a href="#contact" class="service-link inline-flex items-center space-x-2 text-primary font-semibold">
                         <span>Start SIP Today</span>
@@ -345,7 +346,7 @@
                         Your Trusted Financial Partner in <span class="text-gradient">Sambhajinagar</span>
                     </h2>
                     <p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
-                        Founded in 2010, Blue Bird Finance has grown from a small consultancy to a trusted financial partner 
+                        Founded in 2024, Blue Bird Finance has grown from a small consultancy to a trusted financial partner 
                         for hundreds of families and businesses in Sambhajinagar. I provide comprehensive financial solutions 
                         under one roof with personalized attention to each client.
                     </p>
@@ -368,7 +369,7 @@
                                 <h3 class="text-2xl font-bold mb-2 text-gray-900 dark:text-white">Visit My Office</h3>
                                 <p class="text-gray-600 dark:text-gray-400">
                                     Beside Aurangpur Police Chowki,<br>
-                                    Jalna Road, Chhatrapati Sambhajinagar<br>
+                                    Aurangpura, Chhatrapati Sambhajinagar<br>
                                     Maharashtra - 431001
                                 </p>
                             </div>
@@ -378,14 +379,14 @@
                                     <i class="fas fa-phone text-primary"></i>
                                     <div>
                                         <p class="text-sm text-gray-500 dark:text-gray-400">Phone</p>
-                                        <p class="font-semibold text-gray-900 dark:text-white">+91 98765 43210</p>
+                                        <p class="font-semibold text-gray-900 dark:text-white">+91 9156296704</p>
                                     </div>
                                 </div>
                                 <div class="flex items-center space-x-3 p-3 bg-gray-100 dark:bg-gray-700 rounded-lg">
                                     <i class="fas fa-envelope text-primary"></i>
                                     <div>
                                         <p class="text-sm text-gray-500 dark:text-gray-400">Email</p>
-                                        <p class="font-semibold text-gray-900 dark:text-white">info@bluebirdfinance.com</p>
+                                        <p class="font-semibold text-gray-900 dark:text-white">bluebirdfinance2000@gmail.com</p>
                                     </div>
                                 </div>
                                 <div class="flex items-center space-x-3 p-3 bg-gray-100 dark:bg-gray-700 rounded-lg">
@@ -397,7 +398,7 @@
                                 </div>
                             </div>
                             
-                            <a href="https://maps.google.com/?q=Beside+Aurangpur+Police+Chowki+Jalna+Road+Sambhajinagar" target="_blank" class="mt-6 w-full inline-flex items-center justify-center space-x-2 bg-primary text-white py-3 rounded-lg hover:bg-primary/90 transition">
+                            <a href="https://maps.app.goo.gl/2R1cHJuYDqrCnKfP9" target="_blank" class="mt-6 w-full inline-flex items-center justify-center space-x-2 bg-primary text-white py-3 rounded-lg hover:bg-primary/90 transition">
                                 <i class="fas fa-map-marked-alt"></i>
                                 <span>Get Directions</span>
                             </a>
@@ -504,7 +505,7 @@
                         <span class="text-xl font-bold text-gray-900 dark:text-white">BLUE BIRD FINANCE</span>
                     </div>
                     <p class="text-gray-600 dark:text-gray-400 text-sm">
-                        Your trusted partner for insurance, loans, and mutual funds in Sambhajinagar since 2010.
+                        Your trusted partner for insurance, loans, and mutual funds in Sambhajinagar since 2024.
                     </p>
                 </div>
                 
@@ -529,7 +530,7 @@
             </div>
             
             <div class="pt-6 border-t border-gray-200 dark:border-gray-800 text-center">
-                <p class="text-gray-500 dark:text-gray-500 text-sm">© 2010-2026 Blue Bird Finance. All rights reserved.</p>
+                <p class="text-gray-500 dark:text-gray-500 text-sm">© 2024-2026 Blue Bird Finance. All rights reserved.</p>
                 <p class="text-gray-500 dark:text-gray-500 text-xs mt-4">*Terms and conditions apply. Insurance is the subject matter of solicitation. Mutual Fund investments are subject to market risks.</p>
             </div>
         </div>
@@ -541,4 +542,4 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
-</html>
+</html> 

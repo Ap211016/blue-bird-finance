@@ -123,10 +123,14 @@ if (counters.length) {
                 const timer = setInterval(() => {
                     count += target / 125;
                     if (count >= target) {
-                        entry.target.textContent = target + (target === 100 ? '%' : '+');
+                        if (target === 90) {
+                            entry.target.textContent = target + '%';
+                        } else {
+                            entry.target.textContent = target + '+';
+                        }
                         clearInterval(timer);
                     } else {
-                        entry.target.textContent = Math.floor(count) + (target === 100 ? '%' : '+');
+                        entry.target.textContent = Math.floor(count) + (target === 90 ? '%' : '+');
                     }
                 }, 16);
             }
@@ -155,15 +159,15 @@ function fetchMarketData() {
     
     sensex.textContent = mock.sensex.price;
     sensexChange.textContent = mock.sensex.change;
-    sensexChange.className = mock.sensex.positive ? 'text-green-500 text-sm' : 'text-red-500 text-sm';
+    sensexChange.className = mock.sensex.positive ? 'text-green-500 text-xs' : 'text-red-500 text-xs';
     
     nifty.textContent = mock.nifty.price;
     niftyChange.textContent = mock.nifty.change;
-    niftyChange.className = mock.nifty.positive ? 'text-green-500 text-sm' : 'text-red-500 text-sm';
+    niftyChange.className = mock.nifty.positive ? 'text-green-500 text-xs' : 'text-red-500 text-xs';
     
     usdinr.textContent = mock.usdinr.price;
     usdinrChange.textContent = mock.usdinr.change;
-    usdinrChange.className = mock.usdinr.positive ? 'text-green-500 text-sm' : 'text-red-500 text-sm';
+    usdinrChange.className = mock.usdinr.positive ? 'text-green-500 text-xs' : 'text-red-500 text-xs';
     
     if (updateTime) updateTime.textContent = 'just now';
 }

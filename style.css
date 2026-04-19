@@ -63,6 +63,14 @@
     backdrop-filter: blur(10px);
     animation: floatCard 6s ease-in-out infinite;
     white-space: nowrap;
+    width: fit-content;
+    max-width: 100%;
+}
+@media (max-width: 640px) {
+    .floating-card-side {
+        white-space: normal;
+        width: 100%;
+    }
 }
 .dark .floating-card-side {
     background: #1e1e2a;
